@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es" class="loading">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seamaster, a trescientos metros</title>
+<meta name="description" content="Un Omega Seamaster Diver 300M modelado en 3D que se hunde contigo: baja por la página y se abre pieza a pieza hasta los 300 metros.">
+<meta name="theme-color" content="#e9f3f0">
+<meta property="og:title" content="Seamaster, a trescientos metros">
+<meta property="og:description" content="Un Seamaster Diver 300M en 3D que se abre pieza a pieza mientras bajas al fondo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kelvinhe04.github.io/seamaster-300/">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://kelvinhe04.github.io/seamaster-300/og.jpg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="watch.glb" as="fetch" crossorigin>
+  <script type="module" crossorigin src="./assets/index-Djn_jeEq.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BD5v2UaP.css">
+</head>
+<body>
+<div class="loader" role="status">
+  <svg viewBox="-60 -60 120 120" aria-hidden="true"><path d="M-8 -57H8L0 -46Z"/><g id="loaderMarks"></g></svg>
+  <p>Montando el reloj</p>
+</div>
+
+<canvas id="stage"></canvas>
+<div class="labels" id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="#superficie" class="brand">Seamaster</a>
+  <p class="depth"><span class="sr">Profundidad: </span><b id="depth">0</b> m</p>
+</header>
+<nav class="gauge" id="nav" aria-label="Etapas de la inmersión">
+  <div id="needle" aria-hidden="true">
+    <p><strong id="stop"></strong><span id="stopDepth"></span></p>
+    <svg viewBox="0 0 54 16"><path class="rim" d="M1 8H53"/><circle class="rim" cx="20" cy="8" r="6.4"/><path class="steel" d="M1 8H20"/><path class="tip" d="M26 8H53"/><circle class="lume" cx="20" cy="8" r="6"/></svg>
+  </div>
+</nav>
+
+<main>
+  <div id="track">
+    <section id="superficie" data-title="Superficie" style="--len:1.8">
+      <div class="panel panel-hero">
+        <div class="lead">
+          <h1>Seamaster Diver 300M, hasta el fondo</h1>
+          <p>Baja y se hunde contigo. Se abre pieza a pieza hasta los 300 metros, el límite que lleva escrito en la esfera.</p>
+        </div>
+        <div class="live">
+          <p>Son las <time id="clock">00:00:00</time><span class="extra"><br>y el día también es el de hoy</span></p>
+          <p class="row"><a class="button solid" href="#zafiro">Sumergirse</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="zafiro" data-title="Cristal" style="--len:2">
+      <div class="panel at-left">
+        <h2>La arena no puede con él</h2>
+        <p>Es zafiro sintético, un 9 en la escala de dureza que acaba en el diamante. La arena es cuarzo y se queda en 7, así que resbala sin dejar marca.</p>
+        <p class="note">Va abombado y con antirreflejos por las dos caras. De frente casi desaparece.</p>
+      </div>
+    </section>
+
+    <section id="bisel" data-title="Bisel" style="--len:3">
+      <div class="panel at-left">
+        <h2>El bisel cuenta lo que llevas abajo</h2>
+        <p>Antes de entrar pones el triángulo frente al minutero. Desde ese momento, el minutero señala en el bisel los minutos de inmersión.</p>
+        <p class="note">Solo gira hacia la izquierda. Si un golpe lo mueve, creerás que llevas más tiempo del real, nunca menos.</p>
+      </div>
+    </section>
+
+    <section id="olas" data-title="Esfera" style="--len:2.4">
+      <div class="panel at-right">
+        <h2>A sesenta metros el rojo no existe</h2>
+        <p>El agua se come primero ese color. La firma Seamaster y la punta del segundero siguen siendo rojas, pero aquí ya no llega luz que lo demuestre.</p>
+        <p class="note"><span class="mouse">Pasa la linterna por encima y verás cómo vuelve.</span><span class="touch">Arrastra la linterna con el dedo y verás cómo vuelve.</span> Las olas están vaciadas a láser en una placa de cerámica.</p>
+      </div>
+    </section>
+
+    <section id="helio" data-title="Válvula" style="--len:2.4">
+      <div class="panel at-left">
+        <h2>Una salida para el helio</h2>
+        <p>Los buzos de saturación viven días en cámaras presurizadas con helio, y el gas acaba colándose en el reloj. Al subir se expande, y sin esta válvula de las 10 empujaría el cristal desde dentro.</p>
+        <dl><div><dt>Diámetro</dt><dd>42 mm</dd></div><div><dt>De asa a asa</dt><dd>49,9 mm</dd></div><div><dt>Grosor</dt><dd>13,56 mm</dd></div></dl>
+      </div>
+    </section>
+
+    <section id="calibre" data-title="Calibre" style="--len:3.4">
+      <div class="panel at-right">
+        <h2>Se da cuerda con la muñeca</h2>
+        <p>El rotor del calibre 8800 cae siempre hacia el suelo y carga el muelle en los dos sentidos. <span class="mouse">Sacude el ratón</span><span class="touch">Desliza el dedo</span> para moverlo.</p>
+        <p class="reserve"><span>Reserva: <b id="reserve">18</b> de 55 horas</span><i><i id="reserveBar"></i></i></p>
+        <dl><div><dt>Ritmo</dt><dd>25.200 a/h</dd></div><div><dt>Antimagnético</dt><dd>15.000 gauss</dd></div></dl>
+      </div>
+    </section>
+
+    <section id="despiece" data-title="Despiece" style="--len:4.6">
+      <div class="panel at-top">
+        <h2>Todo el reloj, suspendido</h2>
+      </div>
+    </section>
+
+    <section id="fondo" data-title="Fondo" style="--len:2.8">
+      <div class="panel at-left">
+        <h2>Hasta aquí</h2>
+        <p>Trescientos metros. El agua aprieta con unos 30 kilos sobre cada centímetro cuadrado y del sol no queda nada. Lo que brilla es la luz que el reloj guardó arriba.</p>
+        <p class="row"><button type="button" id="lamp" class="solid" aria-pressed="false">Apagar la linterna</button></p>
+      </div>
+    </section>
+
+    <section id="subida" data-title="Subida" style="--len:2.4">
+      <div class="panel at-right">
+        <h2>Se sube despacio</h2>
+        <p>El brazalete se cierra con dos pulsadores, para que un tirón no lo abra. Debajo de la chapa lleva una extensión que lo alarga lo justo para pasar sobre el neopreno.</p>
+        <p class="note">Mira cómo vuelven los colores: el último en perderse es el primero en llegar.</p>
+      </div>
+    </section>
+
+    <section id="manos" data-title="En tus manos" style="--len:1.6">
+      <div class="panel panel-play">
+        <div class="lead">
+          <h2>De vuelta, en tus manos</h2>
+          <p>Entraste al agua a las <b id="entry">00:00</b> y el bisel lo recuerda: el minutero marca en él cuánto llevas. Arrastra para girar el reloj.</p>
+        </div>
+        <div class="controls">
+          <p class="slide"><label for="explode">Desarmar</label>
+          <input type="range" id="explode" min="0" max="100" value="0"></p>
+          <button type="button" id="turn" class="solid">Girar el bisel</button>
+          <button type="button" id="lights" aria-pressed="false">Hacer de noche</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="spec">
+    <h2>Ficha del reloj</h2>
+    <table>
+      <tr><th scope="row">Referencia</th><td>210.30.42.20.01.001</td></tr>
+      <tr><th scope="row">Calibre</th><td>Omega 8800, automático, Master Chronometer</td></tr>
+      <tr><th scope="row">Cristal</th><td>Zafiro abombado, también en la tapa</td></tr>
+      <tr><th scope="row">Bisel y esfera</th><td>Cerámica negra</td></tr>
+      <tr><th scope="row">Estanqueidad</th><td>300 metros</td></tr>
+      <tr><th scope="row">Peso</th><td>194 gramos con brazalete</td></tr>
+    </table>
+  </div>
+  <div class="credits">
+    <p>Modelo hecho en Blender midiendo fotografías de un Seamaster real, y animado con Three.js y GSAP. El calibre está simplificado: están las piezas que se mueven y las que se ven, no todas las que lleva.</p>
+    <p>La luz del agua es una aproximación: a profundidad real se vería todavía menos.</p>
+    <p>Proyecto personal, sin ánimo de lucro ni relación con OMEGA SA. Omega y Seamaster son marcas de su titular.</p>
+  </div>
+</footer>
+<noscript><p style="padding:2rem">Esta página necesita JavaScript y WebGL para mostrar el reloj.</p></noscript>
+</body>
+</html>
