@@ -1,0 +1,38 @@
+{
+  "name": "omega-seamaster-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Un Seamaster Diver 300M en 3D que se desarma mientras baja a 300 metros",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prints": "node tools/prints.mjs",
+    "model": "blender -b --factory-startup -P blender/watch.py",
+    "bake": "blender -b blender/seamaster.blend -P blender/bake.py -- 64 4096",
+    "maps": "python tools/maps.py",
+    "pack": "node tools/pack.mjs",
+    "cursors": "node tools/cursors.mjs",
+    "deploy": "vite build && node tools/deploy.mjs",
+    "icon": "node tools/icon.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource-variable/saira": "^5.3.1",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.32",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource/jost": "^5.3.1",
+    "@fontsource/michroma": "^5.3.1",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "meshoptimizer": "^1.3.0",
+    "puppeteer-core": "^26.3.0",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.5"
+  }
+}

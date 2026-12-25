@@ -1,0 +1,8 @@
+node_modules
+dist
+blender/out
+*.blend1
+__pycache__
+*.log
+blender/*.blend
+.pages
